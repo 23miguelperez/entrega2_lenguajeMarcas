@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- PARA VALIDAR EL DTD ELIMINA EL COMENTARIO -->
+<!DOCTYPE library SYSTEM "library.dtd">
+
+<!--//////////////////////////////////////////////////////////////////////-->
+
+<!-- PARA VALIDAR EL XSD AÑADE ESTE CODIGO DESPUÉS DE <plataforma
+"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+   xsi:noNamespaceSchemaLocation="library.xsd"
+"
+-->
+
+<library >
+    <book>
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <year>1960</year>
+        <publisher>J.B. Lippincott and Co.</publisher>
+        <pages>281</pages>
+    </book>
+    <book>
+        <title>1984</title>
+        <author>George Orwell</author>
+        <year>1949</year>
+        <publisher>Secker and Warburg</publisher>
+        <pages>328</pages>
+    </book>
+    <book>
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <year>1925</year>
+        <publisher>Charles Scribner's Sons</publisher>
+        <pages>218</pages>
+    </book>
+</library>

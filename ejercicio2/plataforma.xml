@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- PARA VALIDAR EL DTD ELIMINA EL COMENTARIO -->
+<!--<!DOCTYPE plataforma SYSTEM "plataforma.dtd">-->
+
+<!--//////////////////////////////////////////////////////////////////////-->
+
+<!-- PARA VALIDAR EL XSD AÑADE ESTE CODIGO DESPUÉS DE <plataforma
+"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+   xsi:noNamespaceSchemaLocation="plataforma.xsd"
+"
+-->
+<plataforma 
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+   xsi:noNamespaceSchemaLocation="plataforma.xsd"
+   fecha_publicacion="15-11-2025">
+   
+   <cursos>
+      <curso id="DAM">
+         <titulo>DAM</titulo>
+         <nivel>superior</nivel>
+         <modalidad>online</modalidad>
+         <horas>2000h</horas>
+         <modulos>
+            <modulo>
+               <nombre>Lenguaje de marcas</nombre>
+               <horas>100</horas>
+            </modulo>
+         </modulos>
+      </curso>
+      <curso id="DAW">
+         <titulo>DAW</titulo>
+         <nivel>superior</nivel>
+         <modalidad>online</modalidad>
+         <horas>2000</horas>
+         <modulos>
+            <modulo>
+               <nombre>MPO</nombre>
+               <horas>70</horas>
+            </modulo>
+            <modulo>
+               <nombre>Programacion</nombre>
+               <horas>120</horas>
+            </modulo>
+         </modulos>
+      </curso>
+   </cursos>
+
+   <alumnos>
+      <alumno id="al001" nif="000023">
+         <nombre>Miguel Angl perez</nombre>
+         <email>23miguelperz@gmail.com</email>
+         <telefono>635698732</telefono>
+      </alumno>
+      <alumno id="al002" nif="000024">
+         <nombre>Julian Lopez</nombre>
+         <email>jllpopez@gmail.com</email>
+      </alumno>
+   </alumnos>
+
+   <matriculas>
+      <matricula id="M001" alumnoRef="al001" cursoRef="DAW">
+         <fecha_alta>25/09/2025</fecha_alta>
+         <estado>Pendiente</estado>
+      </matricula>
+      <matricula id="M002" alumnoRef="al001" cursoRef="DAM">
+         <fecha_alta>25/09/2025</fecha_alta>
+         <estado>Pendiente</estado>
+      </matricula>
+   </matriculas>
+
+   <evaluaciones>
+      <evaluacion id="EV01" matriculaRef="M001">
+         <instrumento>Examen</instrumento>
+         <convocatoria>Primera</convocatoria>
+         <nota>8.5</nota>
+      </evaluacion>
+      <evaluacion id="EV02" matriculaRef="M001">
+         <instrumento>Trabajo</instrumento>
+         <convocatoria>primera</convocatoria>
+         <nota>9.6</nota>
+      </evaluacion>
+   </evaluaciones>
+</plataforma>
